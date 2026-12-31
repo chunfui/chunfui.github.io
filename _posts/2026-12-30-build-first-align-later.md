@@ -160,5 +160,11 @@ meet, and they meet much faster in the open than in a three-month alignment
 meeting. The cost of reverting a decision has never been this low.
 
 Visibility still matters. It just shouldn't be the gate that decides whether
-you start. It should be how you find your twin. And when you find it, keep
-the problem, not the code.
+you start. It should be how you find your twin.
+
+And when you find your twin, the question is not whose code wins. Each team
+has learned something about its own problem by building: what users really
+needed, which part turned out to be hard, what didn't matter after all. Share
+that learning, and work out the solution together. The code was the cheap
+part. What each team learned about its problem is what it brings to the
+table.
