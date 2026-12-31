@@ -69,6 +69,29 @@ So my view now is the opposite of the old playbook. Every team should feel
 free to prototype its own idea, even before asking around. The stakes are
 low, and the learning is real.
 
+## Software is the means, not the end
+
+There is a quieter change underneath all of this, and I think it matters
+more than the speed.
+
+When we spent months writing tens of thousands of lines by hand, we became
+attached to what we built. That was only human. The software carried our
+nights and weekends, so when someone proposed replacing it, the question we
+asked was "how do I keep my solution alive?" Convergence felt like a loss,
+and defending the code could easily become the goal.
+
+Now that building is cheap, that attachment has very little to hold on to.
+That frees us to ask the question that should have come first all along:
+am I solving the problem for the company?
+
+Software was always a means to an end, never the end itself. The end is the
+engineer who closes a design faster, the flow that stops failing, the
+question that gets answered without a ticket. If another team's solution
+gets there better, the right move is to adopt it and bring over the one
+feature my team still needs. If mine gets there better, theirs should merge
+into mine. Either way, nobody has to lose. What matters is that the problem
+gets solved, not whose code solved it.
+
 ## The part that is still hard
 
 Vibe coding only gets you so far. A prototype without a proper architecture
@@ -137,4 +160,5 @@ meet, and they meet much faster in the open than in a three-month alignment
 meeting. The cost of reverting a decision has never been this low.
 
 Visibility still matters. It just shouldn't be the gate that decides whether
-you start. It should be how you find your twin.
+you start. It should be how you find your twin. And when you find it, keep
+the problem, not the code.
